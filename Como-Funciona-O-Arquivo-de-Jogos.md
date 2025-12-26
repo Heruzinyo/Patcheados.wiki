@@ -155,6 +155,8 @@ A capa do jogo deve ficar em **/static/games/**, em uma pasta com o mesmo nome d
 
 A capa deve ser 460x215 ou 920x430 em formato **JPG**, seu nome dever exatamente `grid.jpg`.
 
+Você pode utilizar uma imagem do [SteamGridDB](https://www.steamgriddb.com/) ou fazer uma por conta própria caso não exista.
+
 Priorize imagens MozJPEG com qualidade 85.
 
 * `/static/games/Danganronpa_Trigger_Happy_Havoc/grid.jpg`
