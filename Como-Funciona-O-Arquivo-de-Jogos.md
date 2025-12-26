@@ -1,4 +1,4 @@
-### Você pode pegar um template de jogo [aqui]().
+### Você pode pegar um template de jogo [aqui](https://github.com/Heruzinyo/Patcheados/blob/main/archetypes/games.md).
 
 Cada jogo é representado por um arquivo **Markdown**, que utiliza **front matter em YAML** (o bloco entre `---`).
 
@@ -31,7 +31,7 @@ title: "Danganronpa: Trigger Happy Havoc"
 
 Idioma principal em que o jogo foi escrito.
 
-Vocẽ pode ver a lista de idiomas disponíveis [aqui](), caso o idioma não esteja na lista vocẽ pedir para adicionar.
+Vocẽ pode ver a lista de idiomas disponíveis [aqui](https://github.com/Heruzinyo/Patcheados/blob/main/data/search.yaml), caso o idioma não esteja na lista vocẽ pedir para adicionar.
 
 ```yaml
 language: "Japonês"
@@ -88,7 +88,7 @@ version: "1.0"
 
 Lista de regiões onde o jogo foi lançado ou distribuído. Sempre em lista, mesmo com apenas um item.
 
-Vocẽ pode ver a lista de regiões disponíveis [aqui](), caso a região não esteja na lista vocẽ pedir para adicionar.
+Vocẽ pode ver a lista de regiões disponíveis [aqui](https://github.com/Heruzinyo/Patcheados/blob/main/data/search.yaml), caso a região não esteja na lista vocẽ pedir para adicionar.
 
 ```yaml
 region:
@@ -107,7 +107,7 @@ players: "1"
 
 Lista de todas as plataformas suportadas pelo jogo. Sempre em lista, mesmo com apenas um item.
 
-Vocẽ pode ver a lista de plataformas disponíveis [aqui](), caso a plataforma não esteja na lista vocẽ pedir para adicionar.
+Vocẽ pode ver a lista de plataformas disponíveis [aqui](https://github.com/Heruzinyo/Patcheados/blob/main/data/search.yaml), caso a plataforma não esteja na lista vocẽ pedir para adicionar.
 
 ```yaml
 platforms:
@@ -119,7 +119,7 @@ platforms:
 Redes sociais oficiais do jogo.
 
 * `name` → Nome da rede social.
-  * Utiliza a lista de serviços para o ícone. Vocẽ pode ver a lista de serviços disponíveis [aqui](), caso o serviço não esteja na lista vocẽ pedir para adicionar.
+  * Utiliza a lista de serviços para o ícone. Vocẽ pode ver a lista de serviços disponíveis [aqui](https://github.com/Heruzinyo/Patcheados/blob/main/data/icon.yaml), caso o serviço não esteja na lista vocẽ pedir para adicionar.
 * `url` → Link para a rede social.
 
 ```yaml
@@ -132,7 +132,7 @@ sns:
 
 Tags usadas para organização, busca e filtros no site.
 
-Vocẽ pode ver a lista de tags disponíveis [aqui](), caso a tag não esteja na lista vocẽ pedir para adicionar.
+Vocẽ pode ver a lista de tags disponíveis [aqui](https://github.com/Heruzinyo/Patcheados/blob/main/data/search.yaml), caso a tag não esteja na lista vocẽ pedir para adicionar.
 
 ```yaml
 tags:
