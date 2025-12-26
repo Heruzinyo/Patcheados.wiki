@@ -1,6 +1,6 @@
 ### Você pode pegar um template de jogo [aqui]().
 
-Cada jogo é representado por um arquivo **Markdown**, que utiliza **front matter em YAML*### ### * (o bloco entre `---`).
+Cada jogo é representado por um arquivo **Markdown**, que utiliza **front matter em YAML** (o bloco entre `---`).
 
 É nesse front matter que ficam todas as informações estruturadas sobre o jogo.
 
