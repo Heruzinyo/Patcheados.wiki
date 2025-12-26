@@ -1,4 +1,4 @@
-## Você pode pegar um template de jogo [aqui]().
+### Você pode pegar um template de jogo [aqui]().
 
 Cada jogo é representado por um arquivo **Markdown**, que utiliza **front matter em YAML*### ### * (o bloco entre `---`).
 
@@ -19,7 +19,7 @@ Se não houver uma desambiguação oficial, adicione o ano de lançamento a part
 
 ## Campos YAML
 
-**title**
+### title
 
 Nome do jogo (não confunda com o nome do arquivo!).
 
@@ -27,7 +27,7 @@ Nome do jogo (não confunda com o nome do arquivo!).
 title: "Danganronpa: Trigger Happy Havoc"
 ```
 
-**language**
+### language
 
 Idioma principal em que o jogo foi escrito.
 
@@ -37,7 +37,7 @@ Vocẽ pode ver a lista de idiomas disponíveis [aqui](), caso o idioma não est
 language: "Japonês"
 ```
 
-**developer**
+### developer
 
 Lista de desenvolvedoras do jogo. Sempre em lista, mesmo com apenas um item.
 
@@ -46,7 +46,7 @@ developer:
   - "Spike Chunsoft"
 ```
 
-**publisher**
+### publisher
 
 Lista de distribuidoras do jogo. Sempre em lista, mesmo com apenas um item.
 
@@ -55,7 +55,7 @@ publisher:
   - "Spike Chunsoft"
 ```
 
-**nsfw** *(Opcional)*
+### nsfw *(Opcional)*
 
 Define se o jogo possui conteúdo adulto.
 
@@ -66,7 +66,7 @@ Define se o jogo possui conteúdo adulto.
 nsfw: true
 ```
 
-**release**
+### release
 
 Data de lançamento do jogo no formato **DD/MM/AAAA**.
 
@@ -76,7 +76,7 @@ Para jogos em acesso antecipado, a data deve ser da versão mais recente, após 
 release: "25/11/2010"
 ```
 
-**version**
+### version
 
 Versão mais recente disponível do jogo.
 
@@ -84,7 +84,7 @@ Versão mais recente disponível do jogo.
 version: "1.0"
 ```
 
-**region**
+### region
 
 Lista de regiões onde o jogo foi lançado ou distribuído. Sempre em lista, mesmo com apenas um item.
 
@@ -95,7 +95,7 @@ region:
   - "GLOBAL"
 ```
 
-**players**
+### players
 
 Quantidade máxima de jogadores.
 
@@ -103,7 +103,7 @@ Quantidade máxima de jogadores.
 players: "1"
 ```
 
-**platforms**
+### platforms
 
 Lista de todas as plataformas suportadas pelo jogo. Sempre em lista, mesmo com apenas um item.
 
@@ -114,7 +114,7 @@ platforms:
   - "Sony PlayStation Portable"
 ```
 
-**sns** (Opcional)
+### sns *(Opcional)*
 
 Redes sociais oficiais do jogo.
 
@@ -126,7 +126,7 @@ sns:
     url: "https://store.steampowered.com/app/413410/Danganronpa_Trigger_Happy_Havoc/"
 ```
 
-**tags**
+### tags
 
 Tags usadas para organização, busca e filtros no site.
 
