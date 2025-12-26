@@ -118,7 +118,9 @@ platforms:
 
 Redes sociais oficiais do jogo.
 
-Cada item precisa de `name` (principal) e `url`.
+* `name` → Nome da rede social.
+  * Utiliza a lista de serviços para o ícone. Vocẽ pode ver a lista de serviços disponíveis [aqui](), caso o serviço não esteja na lista vocẽ pedir para adicionar.
+* `url` → Link para a rede social.
 
 ```yaml
 sns:
