@@ -369,7 +369,7 @@ progress:
 
 Lista de screenshots do patch.
 
-Priorize imagens MozJPEG com qualidade 85.
+Priorize imagens MozJPEG com qualidade 85, sem marca d'água.
 
 Os arquivos devem estar dentro da pasta **/static/games/** do jogo, em uma subpasta com o mesmo nome do arquivo do patch.
 
