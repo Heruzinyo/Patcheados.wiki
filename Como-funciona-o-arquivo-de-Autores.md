@@ -1,4 +1,4 @@
-### Você pode pegar um template de autor [aqui]().
+### Você pode pegar um template de autor [aqui](https://github.com/Heruzinyo/Patcheados/blob/main/archetypes/authors.md?plain=1).
 
 Cada autor é representado por um arquivo **Markdown**, que utiliza **front matter em YAML** (o bloco entre `---`).
 
@@ -27,7 +27,7 @@ title: "Heruzinyo"
 Redes sociais oficiais do autor.
 
 * `name` → Nome da rede social.
-  * Utiliza a lista de serviços para o ícone. Vocẽ pode ver a lista de serviços disponíveis [aqui](), caso o serviço não esteja na lista vocẽ pedir para adicionar.
+  * Utiliza a lista de serviços para o ícone. Vocẽ pode ver a lista de serviços disponíveis [aqui](https://github.com/Heruzinyo/Patcheados/blob/main/data/icon.yaml), caso o serviço não esteja na lista vocẽ pedir para adicionar.
 * `url` → Link para a rede social.
 
 ```yaml
@@ -53,5 +53,7 @@ A foto de perfil deve ficar em /static/authors/, e deve ter o mesmo nome do arqu
 A capa deve ser 256x256 em formato JPG.
 
 Priorize imagens MozJPEG com qualidade 85.
+
+> Você pode utilizar o [Squoosh](https://squoosh.app/) para converter.
 
 * `/static/authors/Heruzinyo.jpg`
