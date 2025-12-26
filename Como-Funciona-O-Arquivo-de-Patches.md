@@ -1,4 +1,4 @@
-### Você pode pegar um template de patch [aqui]().
+### Você pode pegar um template de patch [aqui](https://github.com/Heruzinyo/Patcheados/blob/main/archetypes/patches.md?plain=1).
 
 Cada patch é representado por um arquivo **Markdown**, que utiliza **front matter em YAML** (o bloco entre `---`).
 
@@ -95,7 +95,7 @@ publisher:
 
 Lista de todas as plataformas suportadas pelo patch. Sempre em lista, mesmo com apenas um item.
 
-Vocẽ pode ver a lista de plataformas disponíveis [aqui](), caso a plataforma não esteja na lista vocẽ pedir para adicionar.
+Vocẽ pode ver a lista de plataformas disponíveis [aqui](https://github.com/Heruzinyo/Patcheados/blob/main/data/search.yaml), caso a plataforma não esteja na lista vocẽ pedir para adicionar.
 
 ```yaml
 platforms:
@@ -185,7 +185,7 @@ status: "Em Desenvolvimento"
 
 Idioma principal no qual o patch se baseou.
 
-Vocẽ pode ver a lista de idiomas disponíveis [aqui](), caso o idioma não esteja na lista vocẽ pedir para adicionar.
+Vocẽ pode ver a lista de idiomas disponíveis [aqui](https://github.com/Heruzinyo/Patcheados/blob/main/data/search.yaml), caso o idioma não esteja na lista vocẽ pedir para adicionar.
 
 ```yaml
 origin: "Inglẽs"
@@ -266,7 +266,7 @@ Cada item representa **uma versão específica** do patch, devendo priorizar sem
   * `backup` → Backup do download principal.
   * Ausente → Download principal.
 * `provider` → Onde o download está hospedado.
-  * Utiliza a lista de serviços para o ícone. Vocẽ pode ver a lista de serviços disponíveis [aqui](), caso o serviço não esteja na lista vocẽ pedir para adicionar.
+  * Utiliza a lista de serviços para o ícone. Vocẽ pode ver a lista de serviços disponíveis [aqui](https://github.com/Heruzinyo/Patcheados/blob/main/data/icon.yaml), caso o serviço não esteja na lista vocẽ pedir para adicionar.
 * `variant` *(Opcional)* → Variação do patch.
 * `format` → Formato do patch.
 * `version` → Versão do patch.
@@ -305,7 +305,7 @@ Pode incluir guias, arquivos extras ou páginas externas.
 
 * `name` → Nome do recurso.
 * `provider` → Onde o recurso está hospedado.
-  * Utiliza a lista de serviços para o ícone. Vocẽ pode ver a lista de serviços disponíveis [aqui](), caso o serviço não esteja na lista vocẽ pedir para adicionar.
+  * Utiliza a lista de serviços para o ícone. Vocẽ pode ver a lista de serviços disponíveis [aqui](https://github.com/Heruzinyo/Patcheados/blob/main/data/icon.yaml), caso o serviço não esteja na lista vocẽ pedir para adicionar.
 * `format` *(Opcional)* → Formato do arquivo.
 * `url` → Link para o recurso.
 
@@ -370,6 +370,8 @@ progress:
 Lista de screenshots do patch.
 
 Priorize imagens MozJPEG com qualidade 85, sem marca d'água.
+
+> Você pode utilizar o [Squoosh](https://squoosh.app/) para converter.
 
 Os arquivos devem estar dentro da pasta **/static/games/** do jogo, em uma subpasta com o mesmo nome do arquivo do patch.
 
