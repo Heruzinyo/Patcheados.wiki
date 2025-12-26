@@ -1,4 +1,4 @@
-### Você pode pegar um template de jogo [aqui](https://github.com/Heruzinyo/Patcheados/blob/main/archetypes/games.md).
+### Você pode pegar um template de jogo [aqui](https://github.com/Heruzinyo/Patcheados/blob/main/archetypes/games.md?plain=1).
 
 Cada jogo é representado por um arquivo **Markdown**, que utiliza **front matter em YAML** (o bloco entre `---`).
 
