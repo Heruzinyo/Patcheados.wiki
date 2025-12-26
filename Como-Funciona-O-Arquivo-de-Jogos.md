@@ -159,4 +159,6 @@ Você pode utilizar uma imagem do [SteamGridDB](https://www.steamgriddb.com/) ou
 
 Priorize imagens MozJPEG com qualidade 85.
 
+> Você pode utilizar o [Squoosh](https://squoosh.app/) para converter.
+
 * `/static/games/Danganronpa_Trigger_Happy_Havoc/grid.jpg`
