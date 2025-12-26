@@ -1,4 +1,4 @@
-### Você pode pegar um template de círculo [aqui]().
+### Você pode pegar um template de círculo [aqui](https://github.com/Heruzinyo/Patcheados/blob/main/archetypes/circles.md?plain=1).
 
 Cada círculo é representado por um arquivo **Markdown**, que utiliza **front matter em YAML** (o bloco entre `---`).
 
@@ -38,7 +38,7 @@ members:
 Redes sociais oficiais do círculo.
 
 * `name` → Nome da rede social.
-  * Utiliza a lista de serviços para o ícone. Vocẽ pode ver a lista de serviços disponíveis [aqui](), caso o serviço não esteja na lista vocẽ pedir para adicionar.
+  * Utiliza a lista de serviços para o ícone. Vocẽ pode ver a lista de serviços disponíveis [aqui](https://github.com/Heruzinyo/Patcheados/blob/main/data/icon.yaml), caso o serviço não esteja na lista vocẽ pedir para adicionar.
 * `url` → Link para a rede social.
 
 ```yaml
