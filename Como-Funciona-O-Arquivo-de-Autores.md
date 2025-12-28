@@ -50,7 +50,7 @@ Imagem principal do autor usada no site.
 
 A foto de perfil deve ficar em /static/authors/, e deve ter o mesmo nome do arquivo Markdown do autor.
 
-A capa deve ser 256x256 em formato JPG.
+A foto de perfil deve ser 256x256 em formato JPG.
 
 Priorize imagens MozJPEG com qualidade 85.
 
