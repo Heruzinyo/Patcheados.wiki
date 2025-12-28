@@ -267,6 +267,7 @@ Cada item representa **uma versão específica** do patch, devendo priorizar sem
   * Ausente → Download principal.
 * `provider` → Onde o download está hospedado.
   * Utiliza a lista de serviços para o ícone. Vocẽ pode ver a lista de serviços disponíveis [aqui](https://github.com/Heruzinyo/Patcheados/blob/main/data/icon.yaml), caso o serviço não esteja na lista vocẽ pedir para adicionar.
+  * Caso esse campo esteja ausente irá usar o Patcheados como provedor do download. Isso é apenas para downloads que temos permissão de fazer redistribuição direta.
 * `variant` *(Opcional)* → Variação do patch.
 * `format` → Formato do patch.
 * `version` → Versão do patch.
@@ -323,6 +324,7 @@ Instruções de instalação do patch.
 
 * `platform` → Plataforma à qual o tutorial se aplica.
 * `tutorial` → Tutorial genérico ou customizado.
+  * Utiliza a lista de instalações para o tutorial genérico. Vocẽ pode ver a lista de instalações disponíveis [aqui](https://github.com/Heruzinyo/Patcheados/blob/main/data/install.yaml), caso a instalação não esteja na lista vocẽ pedir para adicionar (se for genérica o suficiente).
 
 ```yaml
 install:
