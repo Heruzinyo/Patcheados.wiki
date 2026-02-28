@@ -174,6 +174,7 @@ Status de desenvolvimento geral.
 
 * `Concluído`
 * `Em Desenvolvimento`
+* `Alpha`
 * `Pausado`
 * `Cancelado`
 
