@@ -146,17 +146,6 @@ Indica que o patch utiliza Machine Translation (MTL), total ou parcialmente.
 mtl: true
 ```
 
-### ai_dub *(Opcional)*
-
-Indica que o patch utiliza dublagem gerada por Inteligência Artificial, total ou parcialmente.
-
-* `true` → Marca patch como Dub IA.
-* `false` ou ausente → Nada.
-
-```yaml
-ai_dub: true
-```
-
 ### external *(Opcional)*
 
 Indica que o patch é disponibilizado de forma externa ao jogo, como vídeos ou documentos com a tradução.
